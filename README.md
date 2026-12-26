@@ -65,3 +65,7 @@ swift tools/make_icon.swift && iconutil -c icns AppIcon.iconset && rm -rf AppIco
 | `Sources/Toolbar.swift` | Barras de herramientas, botones y selector de colores |
 | `Sources/Preferences.swift` | Modelo de ajustes y ventana de Preferencias (SwiftUI) |
 | `tools/make_icon.swift` | Generador del icono de la app |
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
